@@ -97,11 +97,4 @@ The comparison CSV files include:
 - `max_abs_error`
 - `rel_l2 = ||u_pred - u_true||_2 / ||u_true||_2`
 
-## Cleanup Decisions
 
-Removed legacy pieces:
-
-- SSBroyden optimizer and vendored self-scaled optimizer backend.
-- Physics curriculum and IC-only warmup stages.
-- Old diagnostic scripts and wrapper launchers tied to absolute local paths.
-- Generated cache files, logs, and non-final output directories.
